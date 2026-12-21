@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.122](https://github.com/riderx/vue-timer-hook/compare/v1.0.121...v1.0.122) (2026-12-21)
+
 ### [1.0.121](https://github.com/riderx/vue-timer-hook/compare/v1.0.120...v1.0.121) (2026-12-14)
 
 ### [1.0.120](https://github.com/riderx/vue-timer-hook/compare/v1.0.119...v1.0.120) (2026-12-07)
